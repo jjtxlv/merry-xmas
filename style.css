@@ -762,3 +762,35 @@ footer {
   position: relative;
   z-index: 2;
 }
+
+/* MOBILE SPACING FIX */
+
+@media (max-width: 600px) {
+
+  .tree-stage {
+    height: 53vh;
+    min-height: 360px;
+    margin-bottom: 20px;
+  }
+
+  .gift-section {
+    margin-top: 0;
+    transform: none;
+  }
+
+  .gift-button {
+    min-height: 82px;
+  }
+
+  .letter {
+    padding-bottom: 60px;
+    overflow: visible;
+  }
+
+  .letter-signature {
+    font-size: 30px;
+    line-height: 1.5;
+    padding: 5px 4px 10px;
+    margin-top: 16px;
+  }
+}
